@@ -1,0 +1,10 @@
+cargo:rustc-check-cfg=cfg(armv6m)
+cargo:rustc-check-cfg=cfg(armv7m)
+cargo:rustc-check-cfg=cfg(armv8m)
+cargo:rustc-check-cfg=cfg(cortex_m)
+cargo:rustc-check-cfg=cfg(has_fpu)
+cargo:rustc-cfg=cortex_m
+cargo:rustc-cfg=armv7m
+cargo:rustc-link-search=/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/cortex-m-rt-a475dcdfb3d0459a/out
+cargo:rerun-if-changed=build.rs
+cargo:rerun-if-changed=link.x.in

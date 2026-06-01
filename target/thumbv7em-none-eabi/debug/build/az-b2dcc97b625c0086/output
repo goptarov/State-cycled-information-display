@@ -1,0 +1,6 @@
+$ mkdir -p "/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/az-b2dcc97b625c0086/out/try_track_caller"
+$ cd "/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/az-b2dcc97b625c0086/out/try_track_caller"
+$ printf '%s' "// try_tra"... > "/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/az-b2dcc97b625c0086/out/try_track_caller/try_track_caller.rs"
+$ cd "/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/az-b2dcc97b625c0086/out/try_track_caller" && "/home/gabi/.cargo/bin/rustc" "try_track_caller.rs" "--emit=dep-info,metadata" >& /dev/null
+cargo:rustc-cfg=track_caller
+$ rm -r "/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/build/az-b2dcc97b625c0086/out/try_track_caller"

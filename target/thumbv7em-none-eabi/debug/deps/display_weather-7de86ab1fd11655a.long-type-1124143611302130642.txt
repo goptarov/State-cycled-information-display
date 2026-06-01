@@ -1,0 +1,1 @@
+&embassy_stm32::i2c::I2c<'_, embassy_stm32::mode::Async, embassy_stm32::i2c::Master>: embedded_hal::i2c::I2c

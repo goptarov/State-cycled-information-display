@@ -1,0 +1,10 @@
+/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/deps/embedded_nal-6f7d92aa04e100ed.d: /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/lib.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/dns.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/mod.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/share.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/tcp.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/udp.rs
+
+/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/deps/libembedded_nal-6f7d92aa04e100ed.rmeta: /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/lib.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/dns.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/mod.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/share.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/tcp.rs /home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/udp.rs
+
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/lib.rs:
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/dns.rs:
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/mod.rs:
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/share.rs:
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/tcp.rs:
+/home/gabi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-nal-0.9.0/src/stack/udp.rs:

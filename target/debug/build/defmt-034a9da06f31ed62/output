@@ -1,0 +1,3 @@
+cargo:rustc-link-search=/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/debug/build/defmt-034a9da06f31ed62/out
+cargo:rustc-check-cfg=cfg(c_variadic)
+cargo:rustc-check-cfg=cfg(no_cas)

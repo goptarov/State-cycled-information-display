@@ -1,0 +1,1 @@
+Screen<'_, _, _, I2CInterface<&embassy_stm32::i2c::I2c<'_, embassy_stm32::mode::Async, embassy_stm32::i2c::Master>>, ssd1306::prelude::DisplaySize128x64>

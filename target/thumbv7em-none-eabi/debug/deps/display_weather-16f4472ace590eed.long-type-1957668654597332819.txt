@@ -1,0 +1,1 @@
+Screen<'_, &embassy_embedded_hal::shared_bus::asynch::i2c::I2cDevice<'_, _, _>, I2CInterface<&embassy_embedded_hal::shared_bus::asynch::i2c::I2cDevice<'_, _, _>>, ssd1306::prelude::DisplaySize128x64>

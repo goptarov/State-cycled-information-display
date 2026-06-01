@@ -1,0 +1,7 @@
+/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/deps/embassy_time_driver-7fe529c990ee2183.d: /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/lib.rs /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/tick.rs /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/../README.md
+
+/home/gabi/RustInEmbeddedSystems/embassy/examples/stm32f4/target/thumbv7em-none-eabi/debug/deps/libembassy_time_driver-7fe529c990ee2183.rmeta: /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/lib.rs /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/tick.rs /home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/../README.md
+
+/home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/lib.rs:
+/home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/tick.rs:
+/home/gabi/RustInEmbeddedSystems/embassy/embassy-time-driver/src/../README.md:
